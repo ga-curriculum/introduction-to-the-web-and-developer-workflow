@@ -195,16 +195,17 @@ Write a short (1-2 paragraph) report summarizing your findings. Include:
 
 ## 5\. Wrap-Up and Reflection
 
-\<div class="activity discussion"\>
-\<h2 class="title"\>Web Workflow Reflection\</h2\>
-\<span class="minutes"\>5 min\</span\>
-\</div\>
-
 **Discussion Questions:**
 
 1.  Why do you think the **Elements** panel shows the "DOM" and not just the original HTML file you wrote? (Hint: Think about what happens when you use JavaScript to change things).
 2.  How did the AI help clarify the technical terms found in the Network tab?
 3.  What is the difference between a **Client** and a **Server** in the context of ordering food at a restaurant?
+
+**Instructor Notes:**
+1. Reiterate learning outcomes achieved.
+2. Preview next module: Deep Learning with PyTorch.  
+
+
 
 -----
 
