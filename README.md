@@ -201,12 +201,6 @@ Write a short (1-2 paragraph) report summarizing your findings. Include:
 2.  How did the AI help clarify the technical terms found in the Network tab?
 3.  What is the difference between a **Client** and a **Server** in the context of ordering food at a restaurant?
 
-**Instructor Notes:**
-1. Reiterate learning outcomes achieved.
-2. Preview next module: Deep Learning with PyTorch.  
-
-
-
 -----
 
 ## Resources
