@@ -134,8 +134,8 @@ Think of the web like a restaurant:
   <dt>HTML (The Structure)</dt>
   <dd>HyperText Markup Language is the raw content of a webpage. It defines the structure and meaning of the content (e.g., "This is a headline," "This is a paragraph," "This is an image").</dd>
 
-  <dt>HTML (The Structure)</dt>
-  <dd>CSS (The Style): Cascading Style Sheets determine how the HTML looks. It handles colors, fonts, layouts, and spacing (e.g., "Make the headline blue and center it").</dd>
+  <dt>CSS (The Style)</dt>
+  <dd>Cascading Style Sheets determine how the HTML looks. It handles colors, fonts, layouts, and spacing (e.g., "Make the headline blue and center it").</dd>
 </dl>
 
 ### How They Relate
