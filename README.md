@@ -42,7 +42,36 @@ Upon completion of this session, participants will be able to:
 
 ### How the Web Works
 
-At its core, the web is a conversation between two computers: the **Client** and the **Server**.
+At its core, the World Wide Web operates on a **client-server** model.
+
+A **user's web browser (the client)** initiates a request for information. This request travels across the internet, first resolving the human-readable web address into a machine-readable IP address using a **Domain Name System (DNS) server**. Once the location is known, the browser sends an HTTP request to the target **web server**. The server processes this request and sends back the website data (usually HTML, CSS, and images), which the browser then renders into a viewable page for the user.
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User
+    participant Browser as Client (Web Browser)
+    participant DNS as DNS Server
+    participant Server as Web Server
+
+    User->>Browser: Enters URL (e.g., www.example.com)
+    rect rgb(240, 248, 255)
+    note right of Browser: Domain Resolution Phase
+    Browser->>DNS: Request IP for "www.example.com"
+    DNS-->>Browser: Returns IP Address (e.g., 93.184.216.34)
+    end
+
+    rect rgb(255, 250, 240)
+    note right of Browser: Data Transfer Phase
+    Browser->>Server: Send HTTP GET Request to IP Addr
+    Note over Server: Server receives request,<br/>finds/generates the page
+    Server-->>Browser: Send HTTP Response (HTML/Content)
+    end
+
+    Browser->>User: Renders final webpage onto screen
+```
+
+Hence, the web is a conversation between two computers: the **Client** and the **Server**.
 
   * **The Client:** This is usually your web browser (Chrome, Firefox, Safari) running on your computer or phone. The client *requests* information.
   * **The Server:** A powerful remote computer that stores web site files (HTML, CSS, Images). The server *responds* with information.
