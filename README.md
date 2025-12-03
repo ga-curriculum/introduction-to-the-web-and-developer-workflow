@@ -363,7 +363,7 @@ In this lab, you will act as a "Web Detective." You will use browser DevTools to
 
 ### Part 1: Inspecting the DOM
 
-![lab_part_1.png](Inspecting the Wikipedia DOM using Chrome)
+![Inspecting the Wikipedia DOM using Chrome](./assets/lab_part_1.png)
 
 1.  Open a browser (Chrome is recommended) and navigate to a simple website (e.g., `wikipedia.org`).
 2.  Right-click on the main logo or heading and select **Inspect**.
@@ -373,7 +373,7 @@ In this lab, you will act as a "Web Detective." You will use browser DevTools to
 
 ### Part 2: Analyzing Network Traffic
 
-![lab_part_2.png](Analyzing Network Traffic)
+![Analyzing Network Traffic](./assets/lab_part_2.png)
 
 1.  Click the **Network** tab in DevTools.
 2.  Refresh the page (`Cmd+R` or `Ctrl+R`).
