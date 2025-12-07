@@ -141,39 +141,7 @@ Think of the web like a restaurant:
 ### How They Relate
 The diagram below illustrates the relationship: The Browser uses HTTP to talk to the Server. The Server replies with HTML (the skeleton) and CSS (the skin), which the Browser then assembles for the user.
 
-```mermaid
-graph TD
-    subgraph Client_Side [Client Side]
-        User((User))
-        Browser[<b>Web Browser</b><br/>Chrome/Firefox]
-    end
-
-    subgraph The_Connection [The Connection]
-        HTTP[<b>HTTP</b><br/>Communication Rules]
-    end
-
-    subgraph Server_Side [Server Side]
-        Server[<b>Web Server</b><br/>Stores Data]
-        Files[<b>Site Files</b>]
-    end
-
-    User -->|Interacts with| Browser
-    Browser -->|1. Requests page via| HTTP
-    HTTP -->|Carries request to| Server
-    Server -->|2. Retrieves| Files
-    
-    subgraph File_Types [The Response Data]
-        HTML[<b>HTML</b><br/>The Structure/Bones]
-        CSS[<b>CSS</b><br/>The Styling/Paint]
-    end
-    
-    Files --- HTML
-    Files --- CSS
-    
-    HTML -->|3. Sent back via HTTP| Browser
-    CSS -->|3. Sent back via HTTP| Browser
-    Browser -->|4. Renders HTML + CSS| User
-```
+![Browser HTTP](./assets/http.png)
 
 
 ## 3. How Browsers Render the Web
